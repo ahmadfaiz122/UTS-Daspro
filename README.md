@@ -311,7 +311,7 @@ Mendeklarasikan array `Barang data[KAPASITAS_DATA]`, memuat data awal, lalu menj
 
 ## Anggota Kelompok
 
-| Nama | NIM | Peran |
-|------|-----|-------|
-| (isi nama) | (isi NIM) | (isi peran) |
-| (isi nama) | (isi NIM) | (isi peran) |
+| Nama | NIM |
+|------|-----|
+| Achmad Airlangga Justitia Yuansyah | 26032014017 |
+| Masayu Dwi Ajeng Putri Wijaya | 26032014062 |
